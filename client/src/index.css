@@ -1,0 +1,292 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* IRANSansX Fonts (with Persian Digits) */
+@font-face {
+  font-family: 'IRANSansX';
+  src: url('./assets/fonts/iran-sans-x/IRANSansXFaNum-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  src: url('./assets/fonts/iran-sans-x/IRANSansXFaNum-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  src: url('./assets/fonts/iran-sans-x/IRANSansXFaNum-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  src: url('./assets/fonts/iran-sans-x/IRANSansXFaNum-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'IRANSansX';
+  src: url('./assets/fonts/iran-sans-x/IRANSansXFaNum-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* BeautyShopFont alias mapping directly to IRANSansX */
+@font-face {
+  font-family: 'BeautyShopFont';
+  src: url('./assets/fonts/iran-sans-x/IRANSansXFaNum-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BeautyShopFont';
+  src: url('./assets/fonts/iran-sans-x/IRANSansXFaNum-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BeautyShopFont';
+  src: url('./assets/fonts/iran-sans-x/IRANSansXFaNum-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BeautyShopFont';
+  src: url('./assets/fonts/iran-sans-x/IRANSansXFaNum-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'BeautyShopFont';
+  src: url('./assets/fonts/iran-sans-x/IRANSansXFaNum-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --main-color: #EA3788 !important;
+  --dark-main-color: #B01F61 !important;
+  --sec-color: #FF6B8B !important;
+  --sec-color-10: rgba(255, 107, 139, 0.1) !important;
+  --sec-color-100: #FFF0F6 !important;
+  --sec-gradient-color: linear-gradient(135deg, #FF6B8B, #EA3788) !important;
+}
+
+@layer base {
+  html, body, button, input, textarea, select {
+    font-family: 'IRANSansX', 'BeautyShopFont', 'Vazirmatn', system-ui, -apple-system, sans-serif !important;
+  }
+  
+  body {
+    background-color: #f6f6f6 !important;
+    direction: rtl;
+    text-align: right;
+  }
+
+  html, body {
+    overflow-x: hidden !important;
+    max-width: 100vw !important;
+    width: 100% !important;
+  }
+
+  input::-ms-clear,
+  input::-ms-reveal {
+    display: none !important;
+    width: 0 !important;
+    height: 0 !important;
+  }
+
+  input::-webkit-search-decoration,
+  input::-webkit-search-cancel-button,
+  input::-webkit-search-results-button,
+  input::-webkit-search-results-decoration {
+    -webkit-appearance: none !important;
+    display: none !important;
+  }
+}
+
+/* ========================================================
+   MOBILE RESPONSIVE PERFECTION OVERHAUL (< 768px)
+   ======================================================== */
+@media (max-width: 768px) {
+  /* Prevent horizontal gutter scrolling from Bootstrap rows */
+  .container, .container-fluid {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+    max-width: 100% !important;
+    overflow-x: hidden;
+  }
+  
+  .row {
+    margin-left: -6px !important;
+    margin-right: -6px !important;
+  }
+  
+  .row > * {
+    padding-left: 6px !important;
+    padding-right: 6px !important;
+  }
+
+  /* Section Spacing on Mobile */
+  section {
+    margin-bottom: 2rem !important;
+  }
+
+  /* Hero Slider Pagination & Controls */
+  .hero-swiper-bullet {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 9999px;
+    background: rgba(255, 255, 255, 0.45);
+    margin: 0 4px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  .hero-swiper-bullet-active {
+    width: 26px;
+    background: #ffffff;
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.85);
+  }
+
+  /* Instant Offer Mobile Refinements */
+  .instant-offer {
+    border-radius: 20px !important;
+  }
+  .instant-offer.with-backdrop:before,
+  .instant-offer.with-backdrop:after {
+    display: none !important;
+  }
+  .instant-offer .instant-offer-title {
+    font-size: 13px !important;
+    padding: 8px 14px !important;
+  }
+
+  /* Category Circles: 4-Column Grid on Mobile */
+  .product-cats {
+    padding: 8px 0 !important;
+  }
+  .product-cats .d-flex {
+    flex-direction: column !important;
+    gap: 8px !important;
+  }
+  .product-cats .head-cat {
+    width: 100% !important;
+    min-height: auto !important;
+    padding: 6px !important;
+    border-radius: 16px !important;
+  }
+  .product-cats .head-cat .head-cat-inner {
+    padding: 10px 16px !important;
+  }
+  .product-cats .head-cat .head-cat-inner b {
+    font-size: 14px !important;
+    line-height: 20px !important;
+  }
+  .product-cats .head-cat .head-cat-inner span {
+    font-size: 10px !important;
+  }
+  .product-cats .cat-items {
+    width: 100% !important;
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    gap: 6px !important;
+  }
+  .product-cats .cat-item {
+    width: 100% !important;
+    min-height: 90px !important;
+    border-radius: 14px !important;
+    padding: 3px !important;
+  }
+  .product-cats .cat-item a {
+    border-radius: 12px !important;
+    padding: 4px 2px !important;
+  }
+  .product-cats .cat-item a img {
+    width: 42px !important;
+    height: 42px !important;
+    transform: translateY(-2px) !important;
+    margin-bottom: 2px !important;
+  }
+  .product-cats .cat-item a span {
+    font-size: 10px !important;
+    line-height: 13px !important;
+    margin-bottom: 4px !important;
+    padding: 0 2px !important;
+    text-align: center !important;
+    font-weight: bold !important;
+  }
+  .product-cats .btn-outline-light {
+    display: none !important;
+  }
+
+  /* Feature Boxes: 2x2 Grid on Mobile */
+  .features-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 8px !important;
+  }
+  .feature-box {
+    padding: 10px 12px 10px 8px !important;
+    gap: 10px !important;
+    border-radius: 16px !important;
+  }
+  .feature-box img {
+    width: 28px !important;
+    height: 28px !important;
+  }
+  .feature-box .text {
+    padding: 2px 0 !important;
+  }
+  .feature-box .text b {
+    font-size: 12px !important;
+    line-height: 16px !important;
+  }
+  .feature-box .text span {
+    font-size: 10px !important;
+    line-height: 14px !important;
+  }
+  .feature-box .text:before {
+    right: -6px !important;
+  }
+
+  /* Footer Mobile Refinements */
+  footer {
+    padding-bottom: 20px !important;
+  }
+  footer .inner {
+    padding: 20px 12px !important;
+    border-radius: 20px !important;
+  }
+  footer .footer-text-col,
+  footer .footer-contact-col {
+    width: 100% !important;
+    padding: 0 4px !important;
+  }
+  footer .footer-menu-col,
+  footer .footer-menu-col.left {
+    width: 50% !important;
+    padding: 0 4px !important;
+    margin-top: 16px !important;
+  }
+}

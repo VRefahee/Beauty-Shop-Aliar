@@ -1,0 +1,12 @@
+{
+  "name": "selura-beauty",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "npm --prefix server install --omit=dev --no-audit --no-fund",
+    "build:client": "npm --prefix client run build",
+    "build:all": "npm --prefix client install --include=dev && npm --prefix client run build && npm --prefix server install",
+    "start": "node server/server.js"
+  }
+}

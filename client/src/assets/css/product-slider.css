@@ -1,0 +1,111 @@
+.product-slider{
+    position: relative;
+}
+.product-slider .d-flex{
+    margin-bottom: 24px;
+}
+.product-slider .swiper-slide{
+    height: auto;
+    margin-bottom: 40px;
+}
+.head-product-slider{
+    position: relative;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 16px;
+}
+
+.head-product-slider .head-product-slider-inner{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+}
+.head-product-slider .head-product-slider-inner .title{
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 28px;
+    color: var(--black-color);
+}
+.head-product-slider .head-product-slider-inner .subtitle{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 19px;
+    color: var(--black-color-70);
+}
+.product-slider .btn-outline-light{
+    padding: 8px;
+    background: var(--white-color);
+    border-radius: 16px;
+    display: block;
+    position: relative;
+}
+.product-slider .btn-outline-light span{
+    font-size: 14px;
+    line-height: 18px;
+    font-weight: bold;
+    color: var(--black-color);
+    text-align: center;
+    display: block;
+}
+.product-slider .btn-outline-light .inner{
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+    border: 1px solid var(--sec-color-10);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    transition: all .3s ease-in-out;
+    padding: 4px 12px;
+}
+.product-slider .btn-outline-light:hover .inner{
+    background: var(--sec-color-10);
+}
+
+@media (max-width: 1399px) {
+    .main-product-box .info .btn{
+        padding: 15px 5px;
+    }
+}
+
+@media (max-width: 767px) {
+    .product-slider .d-flex {
+        display: flex !important;
+        flex-direction: row !important;
+        justify-content: space-between !important;
+        align-items: center !important;
+        margin-bottom: 16px;
+    }
+    .product-slider .swiper-wrapper {
+        display: flex !important;
+        flex-direction: row !important;
+    }
+    .product-slider .swiper-slide {
+        margin-bottom: 8px;
+    }
+    .body-product-slider{
+        padding-bottom: 0px;
+    }
+    .product-slider .btn-outline-light{
+        padding: 4px;
+        position: relative;
+        bottom: auto;
+        left: auto;
+        border-radius: 12px;
+    }
+    .product-slider .btn-outline-light .inner{
+        padding: 4px 10px;
+        border-radius: 8px;
+    }
+    .product-slider .btn-outline-light span{
+        font-size: 11px;
+        line-height: 14px;
+    }
+    .product-slider .btn-outline-light svg{
+        width: 32px;
+        height: 10px;
+    }
+}

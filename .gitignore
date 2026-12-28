@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production Builds
+client/build/
+
+# Environment Variables & Secrets
+.env
+.env.local
+server/.env
+server/.env.local
+client/.env
+client/.env.local
+
+# Logs & Debugging
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Temporary files & Uploads
+server/uploads/temp/*
+!server/uploads/temp/.gitkeep
+client/public/uploads/media/*
+!client/public/uploads/media/.gitkeep
+__pycache__/
+*.pyc
+*.py
+*.xlsx
+*.csv
+server/local_db/
+server/simulate_*.js
+server/test_*.js
+server/capture_*.js
+server/start_embedded_mongo.js
+client/public/uploads/*
+!client/public/uploads/.gitkeep

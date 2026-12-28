@@ -1,0 +1,15 @@
+{
+  "platform": "node",
+  "app": "selura-beauty",
+  "team-id": "6aabb9ddbb2b4e5a1c0af781",
+  "port": 3000,
+  "build": {
+    "location": "germany"
+  },
+  "disks": [
+    {
+      "name": "uploads",
+      "mountTo": "/app/client/public/uploads"
+    }
+  ]
+}
