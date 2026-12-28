@@ -2636,3 +2636,118 @@ body.ws-cart-popup-open {
         width: 100%;
     }
 }
+
+
+/* Fix desktop header left-box alignment & overflow across all desktop widths */
+.header-box {
+    flex-wrap: nowrap;
+    align-items: stretch;
+}
+.header-box .right-box {
+    flex: 0 0 170px;
+    width: auto;
+}
+.header-box .middle-box {
+    flex: 1 1 auto;
+    min-width: 0;
+    width: auto;
+}
+.header-box .left-box {
+    flex: 0 0 auto;
+    width: auto;
+    min-width: 260px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 12px;
+    overflow: visible;
+}
+.header-box .left-box .top-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    padding-top: 0;
+    flex-wrap: nowrap;
+}
+.header-box .left-box .btn-logged-in {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 8px !important;
+    height: 46px !important;
+    padding: 0 12px 0 6px !important;
+    white-space: nowrap !important;
+    flex: 1 1 auto !important;
+    width: auto !important;
+}
+.header-box .left-box .btn-logged-in span {
+    padding: 0 !important;
+    white-space: nowrap !important;
+    line-height: 1 !important;
+}
+.header-box .left-box .btn-logged-in i {
+    flex-shrink: 0 !important;
+    width: 32px !important;
+    height: 32px !important;
+    margin: 0 !important;
+}
+.header-box .left-box .mini-cart-wrap {
+    flex: 0 0 auto;
+}
+.header-box .left-box .mini-cart {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 6px !important;
+    height: 46px !important;
+    padding: 0 10px 0 6px !important;
+    white-space: nowrap !important;
+    width: auto !important;
+}
+.header-box .left-box .mini-cart .count {
+    padding: 0 !important;
+    line-height: 1 !important;
+}
+.header-box .left-box .mini-cart i {
+    flex-shrink: 0 !important;
+    width: 32px !important;
+    height: 32px !important;
+    margin: 0 !important;
+}
+.header-box .left-box .btn-support {
+    width: 100% !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+    gap: 10px !important;
+    padding: 0 12px 0 6px !important;
+    white-space: nowrap !important;
+}
+.header-box .left-box .btn-support span {
+    display: inline !important;
+    white-space: nowrap !important;
+}
+.header-box .left-box .btn-support b {
+    white-space: nowrap !important;
+}
+@media (max-width: 1199px) {
+    .header-box .right-box {
+        flex: 0 0 136px;
+    }
+    .header-box .left-box {
+        min-width: 244px;
+        padding: 12px;
+    }
+    .header-box .left-box .btn-logged-in span {
+        display: inline !important;
+    }
+    .header-box .left-box .btn-support span {
+        display: none !important;
+    }
+    .header-box .middle-box {
+        padding: 14px 16px;
+    }
+}
